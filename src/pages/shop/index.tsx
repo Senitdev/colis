@@ -6,17 +6,15 @@ import Link from "next/link";
 import { useState } from "react";
 export default function ShopPage() {
     const[motCle, setMotCle] = useState();
-  const titreLeft="JUMUA EDMARK";
+     const titreLeft="JUMUA EDMARK";
+    /*
  const titreCenter="PREPARER LA KORITE"
     const titreRight="JUMIA";
+    */
     const handleSearch = (e:any) => {
         e.preventDefault();                 
         setMotCle(e.target.value);
     };
-const handleLogin = () => {
-    console.log("login");
-}
-
  return (
     <div className="flex flex-col bg-gray-200">
       <Image src={"/assets/headerImage.gif"} alt="Picture of the author" width={1700} height={500} />

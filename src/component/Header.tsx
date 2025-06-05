@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 //import { MenuIcon,XIcon} from '@heroicons/react/24/outline';
-import {Bars3Icon,XMarkIcon} from '@heroicons/react/24/outline';
+import {Bars3Icon} from '@heroicons/react/24/outline';
 import { XIcon } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';

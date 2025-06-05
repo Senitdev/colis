@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import SideNav from '../dashboard/sideNav';
 
 export default function CreateShipmentForm() {
   const [formData, setFormData] = useState({

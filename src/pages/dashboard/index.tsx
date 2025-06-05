@@ -1,6 +1,5 @@
 
-import { List } from "lucide-react";
-import SideNav from "./sideNav";
+
 import ShipmentTableToday from "@/component/shipment/ShipmentTableToday";
 
 export default function DashboardLayout(){

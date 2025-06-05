@@ -83,8 +83,7 @@ const ShipmentTableToday = () => {
   return (
     <div style={{ padding: 20 }}>
     {loading && <div className="flex items-center justify-center w-full h-full py-8">Chargement en cours... </div>}
-    
-
+    <h1 className="text-2xl font-bold mb-4">Liste des colis du jour</h1>
       {/* 🔍 Formulaire de recherche */}
       <form onSubmit={handleSearch} style={{ marginBottom: 10 }}>
         <input
@@ -101,7 +100,9 @@ const ShipmentTableToday = () => {
           {/* 🔄 Réinitialiser */}
           Réinitialiser
         </button>
+        <button style={{ marginLeft: '10px' , padding: '5px', borderRadius: '5px', border: '1px solid orange' ,cursor: 'pointer'}}>afficher la carte</button>
       </form>
+      
 
       {/* 🧾 Tableau des colis */}
       <table style={{ width: '100%', borderCollapse: 'collapse' }}>
@@ -145,7 +146,9 @@ const ShipmentTableToday = () => {
           Suivant ▶
         </button>
       </div>
+     
     </div>
+    
   );
 };
 
