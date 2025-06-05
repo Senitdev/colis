@@ -1,7 +1,6 @@
 // Definition: Ce composant permet d'afficher les catégories
 import Link from "next/link.js";
 import {categorie} from "./categorie.js";
-import { useState } from "react";
 export default function AfficheCategorie() {
   return (
         <div>

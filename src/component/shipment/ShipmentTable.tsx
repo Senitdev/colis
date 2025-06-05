@@ -36,7 +36,7 @@ const ShipmentTable = () => {
   }, []);
 
   // 🔍 Recherche par ID
-  const handleSearch = (e:any) => {
+  const handleSearch = (e:React.FormEvent) => {
     e.preventDefault();
     if (!searchId.trim()) {
       setData(originalData);

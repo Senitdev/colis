@@ -1,4 +1,4 @@
-import SideNav from "../dashboard/sideNav";
+
 
 export default function AboutPage() {
 return ( 

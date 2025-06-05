@@ -18,9 +18,9 @@ export default function RessourcesPage(){
         }
     ]
     return<div className="flex flex-col ml-15 py-15">
-        {Items.map((item) => (
+        {Items.map((item,index) => (
                 <div className="">
-                 <div key={item.id}>
+                 <div key={index}>
                     <div className="flex flex-row">
                     <item.icone className="w-6 m-2" />
                     <h3 className="font-bold  mt-2 text-blue-600"> {item.libelle}</h3>

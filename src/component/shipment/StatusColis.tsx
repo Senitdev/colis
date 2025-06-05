@@ -10,7 +10,7 @@ interface StatusColisProps {
 interface StatusColisProps {
     tabColis: StatusColisProps[];
 }
-function StatusColis({tabColis}: StatusColisProps){
+export function StatusColis({tabColis}: StatusColisProps){
     return(<div>
         <table className="table w-full">
             <thead>

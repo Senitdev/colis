@@ -42,9 +42,9 @@ const DataItem=[
     return (
         <>
         <div className="flex flex-row  flex-wrap">
-            {DataItem.map((item) => (
+            {DataItem.map((item,index) => (
                 <div className="w-1/2">
-                <div key={item.id} className="m-5 p-4 rounded shadow h-30">
+                <div key={index} className="m-5 p-4 rounded shadow h-30">
                     <div className="flex flex-row ml-4">
                     <item.icone className="w-6 m-2" />
                     <h3 className="font-bold text-align-left mt-2 text-blue-600"> {item.title}</h3>

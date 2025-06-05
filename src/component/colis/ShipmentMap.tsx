@@ -3,7 +3,6 @@
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
-import { useEffect } from 'react';
 
 // 🛑 Fix de l’icône par défaut de Leaflet (sinon elle ne s’affiche pas)
 delete (L.Icon.Default.prototype as any )._getIconUrl;

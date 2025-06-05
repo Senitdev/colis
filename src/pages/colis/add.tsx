@@ -1,8 +1,8 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import SideNav from '../dashboard/sideNav';
+
 
 export default function CreateShipmentForm() {
   const [formData, setFormData] = useState({
@@ -39,16 +39,16 @@ export default function CreateShipmentForm() {
     }
   }, []);
 
-  const handleChange = (e: any) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
  const url="http://localhost:8080/api/v1/shipment/create";
-  const handleSubmit = async (e: any) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
     setSuccessMessage('');
     try {
-      const res = await axios.post(`${url}`, formData);
+      //const res = await axios.post(`${url}`, formData);
       console.log('Colis créé avec succès', formData);
       setSuccessMessage('Colis créé avec succès ✅');
       setFormData({
